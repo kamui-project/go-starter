@@ -1,3 +1,3 @@
 module example.com/kamui/dev-go127-smoke
 
-go 1.27.4
+go 1.26.0
